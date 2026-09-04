@@ -1,0 +1,6 @@
+# EPSU Legon – robots policy
+User-agent: *
+Allow: /
+Disallow: /admin
+
+# The admin panel is not a search engine destination.

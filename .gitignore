@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Environment secrets (keep .env.example)
+.env
+.env.local
+.env.*.local
+
+# Runtime database
+server/data/*
+!server/data/.gitkeep
+*.db
+*.db-wal
+*.db-shm
+
+# Generated standalone file (regenerate with `node render-all.mjs`)
+EPSU_Legon_Campus_Church.html
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Caches
+.cache/
+.npm/
+
+oracleJdk-26/
+node_modules/

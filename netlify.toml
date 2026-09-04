@@ -1,0 +1,39 @@
+# Netlify deployment configuration for EPSU Legon
+# Static-only deployment (see README "Option 2").
+# For the full app (website + API + admin) deploy the Node server on a Node host instead.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Never index the admin panel
+[[headers]]
+  for = "/admin.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+# Long-term cache for hashed assets
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# SPA fallback: all routes serve the app
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# 404 page
+[[redirects]]
+  from = "/404"
+  to = "/404.html"
+  status = 404
+
+# --- Optional: proxy API calls to a backend hosted elsewhere -------------
+# Uncomment and set your API URL if you run the backend on a separate host.
+# [[redirects]]
+#   from = "/api/*"
+#   to = "https://YOUR-API.example.com/:splat"
+#   status = 200
+#   force = true
