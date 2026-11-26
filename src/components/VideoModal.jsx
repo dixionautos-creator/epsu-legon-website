@@ -92,7 +92,7 @@ export default function VideoModal({ sermon, onClose, onListenInstead }) {
             /* ── Thumbnail / play-button overlay ── */
             <>
               <img
-                src={sermon.image || '/images/latest-sermon.jpg'}
+                src={sermon.image || '/images/patron-full.jpg'}
                 alt={sermon.title}
                 className="w-full h-full object-cover opacity-70"
               />

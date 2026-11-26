@@ -141,7 +141,7 @@ export default function ContactPage() {
                 <div>
                   <h4 className="text-xs font-bold uppercase tracking-wider text-[#736369]">Social Handles</h4>
                   <p className="text-sm font-bold text-[#7A1F3D] mt-0.5">{churchInfo.contact.socialHandle}</p>
-                  <p className="text-xs text-[#736369] mt-0.5">Instagram, YouTube, Twitter / X, TikTok</p>
+                  <p className="text-xs text-[#736369] mt-0.5">Instagram, YouTube, TikTok</p>
                 </div>
               </div>
             </div>

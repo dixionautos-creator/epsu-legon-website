@@ -176,7 +176,7 @@ export const ministries = [
     name: "Evangelism & Outreach",
     shortDesc: "Sharing the Gospel of Jesus Christ with clarity and compassion across all Legon halls and lecture theatres.",
     icon: "Flame",
-    leader: "[Evangelism Head]",
+    leader: "Daniel Edem Letsu",
     activities: [
       "Hall-to-hall evangelism in traditional and diaspora hostels",
       "Campus open-air gospel blitzes and tract distribution",
@@ -191,7 +191,7 @@ export const ministries = [
     subtitle: "The Voices of EPSU",
     shortDesc: "Leading the campus congregation into deep, heartfelt praise, contemporary worship, and rich choral harmonies.",
     icon: "Mic2",
-    leader: "[Choir Director]",
+    leader: "Pearl Doe",
     activities: [
       "Vibrant praise and contemporary worship leadership",
       "Traditional choral music and classical hymns in rich harmony",
@@ -205,7 +205,7 @@ export const ministries = [
     name: "Media & Publicity",
     shortDesc: "Capturing, creating, and broadcasting the visual and audio story of EPSU Legon to the university and beyond.",
     icon: "Camera",
-    leader: "[Media Director]",
+    leader: "Edmond Seyram Gbordzor",
     activities: [
       "Photography and videography of church services and gatherings",
       "Social media content creation and campus campaign design",
@@ -219,7 +219,7 @@ export const ministries = [
     name: "Prayer & Intercession",
     shortDesc: "Standing in the gap for the spiritual atmosphere of the university, students' academic success, and revival.",
     icon: "Cross",
-    leader: "[Prayer Coordinator]",
+    leader: "Belinda Agbeka",
     activities: [
       "Leading House of Prayer gatherings at Sarbah Field / Athletic Oval",
       "Campus prayer walks across Legon halls and lecture halls",
@@ -247,7 +247,7 @@ export const ministries = [
     name: "Welfare & Hospitality",
     shortDesc: "Demonstrating the practical love of Christ through student care, visitation, and mutual encouragement.",
     icon: "HeartHandshake",
-    leader: "[Welfare Head]",
+    leader: "Jessica Sogah",
     activities: [
       "Visiting members in their halls and hostels",
       "Distribution of exam survival packages (pens, snacks, scriptures)",
@@ -261,7 +261,7 @@ export const ministries = [
     name: "Ushering & Protocol",
     shortDesc: "Welcoming students with warmth, guiding auditorium flow, and cultivating a serene, orderly worship experience.",
     icon: "UserCheck",
-    leader: "[Ushering Coordinator]",
+    leader: "Dzah Esther",
     activities: [
       "Warmly greeting students and guests at the entrance",
       "Distributing service orders and song sheets",
@@ -483,16 +483,16 @@ export const galleryItems = [
   },
   {
     id: "gal-6",
-    title: "Campus Walks & Christian Brotherhood",
-    category: "Campus Life",
+    title: "Dinner & Leavers Night",
+    category: "Events",
     image: "/images/campus-life.jpg",
-    caption: "Students walking together along Legon's iconic university avenues after fellowship."
+    caption: "EPSU Legon students celebrating and honouring their graduating members at the annual Dinner and Leavers Night."
   },
   {
     id: "gal-7",
     title: "The Word Proclaimed",
     category: "Events",
-    image: "/images/latest-sermon.jpg",
+    image: "/images/patron-full.jpg",
     caption: "Sound biblical preaching challenging student intellects and transforming hearts."
   }
 ];

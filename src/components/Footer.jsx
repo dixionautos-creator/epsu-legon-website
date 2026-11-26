@@ -1,6 +1,6 @@
 import React from 'react';
 import { Church, MapPin, Clock, Mail, Phone, Send, ChevronRight, Heart } from 'lucide-react';
-import { InstagramIcon, YoutubeIcon, TwitterXIcon, WhatsAppIcon } from './SocialIcons';
+import { InstagramIcon, YoutubeIcon, TikTokIcon, WhatsAppIcon } from './SocialIcons';
 import { churchInfo } from '../data/churchData';
 
 export default function Footer({ setActivePage, onOpenConnect }) {
@@ -162,14 +162,14 @@ export default function Footer({ setActivePage, onOpenConnect }) {
                 <YoutubeIcon className="w-4 h-4 text-white" />
               </a>
               <a
-                href={churchInfo.contact.socialLinks.twitter}
+                href={churchInfo.contact.socialLinks.tiktok}
                 target="_blank"
                 rel="noreferrer"
                 className="w-9 h-9 rounded-xl bg-white/10 hover:bg-[#7A1F3D] flex items-center justify-center transition-colors border border-white/15"
-                title="Twitter @epsulegonofficial"
-                aria-label="Twitter"
+                title="TikTok @epsulegonofficial"
+                aria-label="TikTok"
               >
-                <TwitterXIcon className="w-4 h-4 text-white" />
+                <TikTokIcon className="w-4 h-4 text-white" />
               </a>
               <button
                 onClick={onOpenConnect}

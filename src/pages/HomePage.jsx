@@ -3,7 +3,7 @@ import {
   Calendar, Clock, MapPin, ChevronRight, Play, Volume2, ArrowRight, 
   Flame, Camera, BookOpenCheck, HeartHandshake, MessageSquare, Sparkles
 } from 'lucide-react';
-import { InstagramIcon, YoutubeIcon, TwitterXIcon, WhatsAppIcon } from '../components/SocialIcons';
+import { InstagramIcon, YoutubeIcon, TikTokIcon, WhatsAppIcon } from '../components/SocialIcons';
 import { churchInfo, ministries, galleryItems, events as staticEvents, sermons as staticSermons } from '../data/churchData';
 import { useLiveContent } from '../lib/api';
 import { getMinistryIcon } from '../lib/ministryIcon';
@@ -593,13 +593,13 @@ export default function HomePage({
             </a>
 
             <a
-              href={churchInfo.contact.socialLinks.twitter}
+              href={churchInfo.contact.socialLinks.tiktok}
               target="_blank"
               rel="noreferrer"
               className="px-4 py-2 rounded-full bg-[#FAF4F6] hover:bg-[#7A1F3D] text-[#5A1630] hover:text-white text-xs font-bold border border-[#F2DEE4] transition-all flex items-center gap-2"
             >
-              <TwitterXIcon className="w-4 h-4" />
-              <span>Twitter / X</span>
+              <TikTokIcon className="w-4 h-4" />
+              <span>TikTok</span>
             </a>
 
             <button
