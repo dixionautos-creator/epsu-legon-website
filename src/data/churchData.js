@@ -50,18 +50,18 @@ export const churchInfo = {
 
   contact: {
     venue: "Sarbah Chapel, Mensah Sarbah Hall, University of Ghana, Legon Campus",
-    postalAddress: "P.O. Box LG [Church Box], Legon, Accra, Ghana", // TODO: replace [Church Box] with real box number
+    postalAddress: "P.O. Box MD 9, Madina, Accra, Ghana",
     email: "info@epsulegon.org",
     backupEmail: "epsu.legon@gmail.com",
-    phone: "+233 (0) [Phone Number]",        // TODO: replace with real EPSU Legon phone number
-    secondaryPhone: "+233 (0) 24 000 0000",  // TODO: replace with real secondary number
+    phone: "+233 (0) 244 728 774",
+    secondaryPhone: "+233 (0) 540 541 303 / 0559 850 298",
     socialHandle: "@epsulegonofficial",
     socialLinks: {
       instagram: "https://instagram.com/epsulegonofficial",
       youtube: "https://youtube.com/@epsulegonofficial",
       twitter: "https://twitter.com/epsulegonofficial",
       tiktok: "https://tiktok.com/@epsulegonofficial",
-      whatsapp: "https://wa.me/233000000000" // TODO: replace with the real EPSU Legon WhatsApp group invite link (e.g. https://chat.whatsapp.com/XXXX)
+      whatsapp: "https://chat.whatsapp.com/HaIWeX1BPKo4boAZx8IlBj?s=sh&p=a&iam=2"
     }
   }
 };
@@ -233,7 +233,7 @@ export const ministries = [
     name: "Bible Study & Discipleship",
     shortDesc: "Nurturing students in deep Scripture engagement, foundational doctrines, and practical Christian living.",
     icon: "BookOpenCheck",
-    leader: "[Bible Study Coordinator]",
+    leader: "Daniel Edem Letsu",
     activities: [
       "Organizing Midweek gatherings at SRC Union Building / Jean Nelson TV Room",
       "Facilitating hall-based cell group discussions across campus",
