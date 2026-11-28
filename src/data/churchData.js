@@ -51,7 +51,7 @@ export const churchInfo = {
   contact: {
     venue: "Sarbah Chapel, Mensah Sarbah Hall, University of Ghana, Legon Campus",
     postalAddress: "P.O. Box MD 9, Madina, Accra, Ghana",
-    email: "info@epsulegon.org",
+    email: "epsulegon19@gmail.com",
     backupEmail: "epsu.legon@gmail.com",
     phone: "+233 (0) 244 728 774",
     secondaryPhone: "+233 (0) 540 541 303 / 0559 850 298",
