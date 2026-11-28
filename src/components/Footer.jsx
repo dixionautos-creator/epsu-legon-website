@@ -16,9 +16,11 @@ export default function Footer({ setActivePage, onOpenConnect }) {
           {/* Brand & Motto */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-12 h-12 rounded-xl bg-white text-[#5A1630] flex items-center justify-center font-black text-sm shadow-md">
-                EPSU
-              </div>
+              <img
+                src="/images/epsu-logo.png"
+                alt="EPSU Legon Logo"
+                className="w-12 h-12 rounded-full object-contain bg-white p-0.5 shadow-md flex-shrink-0"
+              />
               <div>
                 <h3 className="text-xl font-bold tracking-tight text-white leading-none">EPSU LEGON</h3>
                 <p className="text-xs text-[#E8D5DC]/75 mt-1">University of Ghana Campus</p>

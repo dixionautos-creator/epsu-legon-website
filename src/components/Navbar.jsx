@@ -61,13 +61,12 @@ export default function Navbar({ activePage, setActivePage, onOpenConnect }) {
               className="flex items-center gap-3 text-left group"
               aria-label="EPSU Legon Home"
             >
-              {/* Distinctive Wine & White Crest */}
-              <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-[#7A1F3D] to-[#5A1630] text-white flex items-center justify-center shadow-md group-hover:scale-105 transition-transform flex-shrink-0 border border-[#96294D]">
-                <div className="relative flex flex-col items-center justify-center">
-                  <span className="text-[13px] font-black tracking-tight leading-none">EPSU</span>
-                  <span className="text-[8px] font-bold tracking-widest uppercase text-[#F5E1E8] leading-none mt-0.5">LEGON</span>
-                </div>
-              </div>
+              {/* Official EPSU Logo */}
+              <img
+                src="/images/epsu-logo.png"
+                alt="EPSU Legon Logo"
+                className="w-11 h-11 sm:w-12 sm:h-12 object-contain rounded-full group-hover:scale-105 transition-transform flex-shrink-0"
+              />
 
               <div>
                 <div className="flex items-center gap-1.5">
